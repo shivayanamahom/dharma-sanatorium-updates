@@ -6,12 +6,12 @@
 		<element>pkg_dharmasanatorium</element>
 		<type>package</type>
 		<client>site</client>
-		<version>0.1.4</version>
-		<infourl title="Dharma Sanatorium 0.1.4">https://github.com/shivayanamahom/dharma-sanatorium-updates/releases/tag/v0.1.4</infourl>
+		<version>0.1.5</version>
+		<infourl title="Dharma Sanatorium 0.1.5">https://github.com/shivayanamahom/dharma-sanatorium-updates/releases/tag/v0.1.5</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/shivayanamahom/dharma-sanatorium-updates/releases/download/v0.1.4/pkg_dharmasanatorium-0.1.4.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/shivayanamahom/dharma-sanatorium-updates/releases/download/v0.1.5/pkg_dharmasanatorium-0.1.5.zip</downloadurl>
 		</downloads>
-		<sha256>3301dbe3543b70523fb88ba5d125bc09e238e7979644d8710610388c247be554</sha256>
+		<sha256>582ff896a347b92c2b403cba11335b12f349122b53ff8790b4dfec8aa6a33a74</sha256>
 		<tags>
 			<tag>stable</tag>
 		</tags>
